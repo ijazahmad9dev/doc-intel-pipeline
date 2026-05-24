@@ -1,0 +1,31 @@
+John Doe
+john.doe@email.com | 212-555-0198 | LinkedIn: linkedin.com/in/johndoe
+New York, NY
+
+OBJECTIVE
+Experienced software engineer seeking senior engineering roles in fintech.
+
+EDUCATION
+B.Sc. Computer Science — Columbia University, 2014
+
+WORK EXPERIENCE
+
+Senior Software Engineer — Goldman Sachs, New York
+2019 – Present
+  - Led migration of legacy trading platform to microservices architecture.
+  - Reduced system latency by 40% through caching optimization.
+
+Software Engineer — JP Morgan Chase, New York
+2016 – 2019
+  - Built RESTful APIs for retail banking portal serving 2M+ users.
+  - Collaborated with QA on automated testing pipelines.
+
+Junior Developer — CodeCraft Inc., New York
+2014 – 2016
+  - Developed internal tools in Python and JavaScript.
+
+SKILLS
+Python, Java, Go, Kubernetes, Docker, PostgreSQL, Redis, AWS
+
+CERTIFICATIONS
+AWS Certified Solutions Architect (2022)

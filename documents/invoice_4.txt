@@ -1,0 +1,23 @@
+Global Supply Co.
+P.O. Box 2200, Houston, TX 77002
+
+INVOICE
+
+Invoice Number: GS-20250422
+Company: Global Supply Co.
+Date: April 22, 2025
+Payment Terms: Net 15
+
+Ship To: Desert Bloom Landscaping
+4321 Garden Way, Phoenix, AZ 85001
+
+Products:
+  Irrigation Pipes (100m)    $800.00
+  Sprinkler Heads (50 units) $350.00
+  Fertilizer Mix (20kg)      $240.00
+
+Subtotal:    $1,390.00
+Shipping:      $85.00
+Total Amount: $1,475.00
+
+Please remit payment to: globalsuply@finance.com

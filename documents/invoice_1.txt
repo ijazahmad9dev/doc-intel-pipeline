@@ -1,0 +1,28 @@
+ACME Corporation
+123 Business Ave, New York, NY 10001
+Tel: +1-212-555-0100 | billing@acme.com
+
+INVOICE
+
+Invoice No.: INV-2025-001
+Invoice Date: January 5, 2025
+Due Date: February 5, 2025
+
+Bill To:
+Tech Solutions Ltd.
+456 Client Street, San Francisco, CA 94102
+
+Payment Terms: Net 30
+
+Item                     Qty    Unit Price    Total
+--------------------------------------------------
+Software License          2      $500.00     $1,000.00
+Annual Support Plan       1      $250.00       $250.00
+Setup & Configuration     1      $100.00       $100.00
+--------------------------------------------------
+Subtotal                                    $1,350.00
+Tax (10%)                                     $135.00
+--------------------------------------------------
+Total Amount                                $1,485.00
+
+Bank Transfer: First National Bank | Account: 9876543210 | Routing: 021000021

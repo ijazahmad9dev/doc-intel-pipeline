@@ -1,0 +1,16 @@
+# ── Core document reading ──────────────────────────────────────────────────
+pdfminer.six>=20221105          # Primary PDF text extractor
+pypdf>=3.0.0                    # Fallback PDF reader
+
+# ── NLP / ML ───────────────────────────────────────────────────────────────
+scikit-learn>=1.3.0             # TF-IDF classifier & cosine similarity fallback
+numpy>=1.24.0                   # Array operations
+
+# ── Semantic search (recommended) ──────────────────────────────────────────
+sentence-transformers>=2.6.0    # Local embeddings (all-MiniLM-L6-v2)
+faiss-cpu>=1.7.4                # Approximate nearest-neighbour index
+
+# ── Optional: local LLM for Q&A bonus ─────────────────────────────────────
+# transformers>=4.38.0          # Hugging Face Transformers (uncomment for QA)
+# torch>=2.1.0                  # PyTorch backend (uncomment for QA)
+# accelerate>=0.26.0            # Model loading helpers (uncomment for QA)

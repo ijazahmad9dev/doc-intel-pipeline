@@ -1,0 +1,27 @@
+NOVA Digital Agency
+Suite 400, 55 Tech Park, Austin, TX 78701
+nova@digitalagency.com
+
+TAX INVOICE
+
+Invoice #: ND-20250318
+Date: 18 March 2025
+Due: 17 April 2025
+
+Purchase Order: PO-1122
+
+Billed To:
+StartUp Ventures LLC
+900 Innovation Drive, Austin, TX 78702
+
+Services Rendered:
+  - Website Redesign Package    $2,500.00
+  - SEO Optimization (3 months) $1,200.00
+  - Social Media Campaign         $800.00
+
+Subtotal: $4,500.00
+Discount (5%): -$225.00
+Tax (8.25%): $350.44
+Total Amount Due: $4,625.44
+
+Terms: Payment within 30 days. Late fee 1.5% per month.

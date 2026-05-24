@@ -1,0 +1,29 @@
+Sara Khan
+sara.khan@gmail.com | +1-415-555-0772 | GitHub: github.com/sarakhan
+San Francisco, CA
+
+SUMMARY
+Data scientist with 7 years of experience in machine learning and NLP.
+Passionate about turning data into actionable business insights.
+
+EDUCATION
+M.Sc. Data Science — Stanford University, 2017
+B.Sc. Mathematics — UC Berkeley, 2015
+
+EXPERIENCE
+
+Lead Data Scientist — DataTech AI, San Francisco
+2020 – Present
+  - Built recommendation engine increasing engagement by 35%.
+  - Deployed NLP models for customer support automation.
+
+Data Scientist — Analytics Corp, Palo Alto
+2017 – 2020
+  - Developed churn prediction models with 92% accuracy.
+  - Created A/B testing framework for product teams.
+
+SKILLS
+Python, R, TensorFlow, PyTorch, Scikit-learn, SQL, Spark, Tableau
+
+REFERENCES
+Available upon request.

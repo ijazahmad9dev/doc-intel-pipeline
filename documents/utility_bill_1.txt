@@ -1,0 +1,24 @@
+PowerGrid Energy Solutions
+Customer Service: 1-800-555-POWER | powergrid.com
+
+ELECTRICITY BILL
+
+Account Number: PG-447-2210-09
+Service Address: 22 Maple Street, Denver, CO 80203
+Billing Period: January 1, 2025 – January 31, 2025
+Bill Date: February 2, 2025
+
+Meter Reading:
+  Previous Reading: 14,320 kWh
+  Current Reading:  14,720 kWh
+  Usage:              400 kWh
+
+Charges:
+  Energy Charge (400 kWh × $0.12)   $48.00
+  Distribution Fee                   $8.50
+  Taxes & Regulatory Fees            $4.20
+
+Amount Due: $60.70
+Due Date: February 20, 2025
+
+Pay online at powergrid.com or call 1-800-555-POWER.

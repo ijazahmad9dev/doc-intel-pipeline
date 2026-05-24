@@ -1,0 +1,21 @@
+Blue Sky Services Inc.
+789 Commerce Blvd, Chicago, IL 60601
+
+Invoice Number: INV-8842
+Date: March 12, 2025
+
+From: Blue Sky Services Inc.
+To: Green Valley Retail Co.
+
+Description                  Amount
+---------------------------------
+Consulting Services (20 hrs)  $3,000.00
+Travel Expenses                 $450.00
+Materials & Supplies            $220.50
+---------------------------------
+Subtotal                      $3,670.50
+VAT (8%)                        $293.64
+Grand Total                   $3,964.14
+
+Payment due within 30 days of invoice date.
+Please reference invoice number INV-8842 when remitting payment.

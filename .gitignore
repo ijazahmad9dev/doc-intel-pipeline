@@ -1,0 +1,75 @@
+# ==============================================================================
+# Python Cache and Compiled files
+# ==============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ==============================================================================
+# Virtual Environments
+# ==============================================================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+include/
+lib/
+lib64/
+share/
+
+# ==============================================================================
+# Project Specific Outputs and Vector Search Indices
+# ==============================================================================
+# Dynamic classification/extraction outputs and local FAISS/TF-IDF search indices
+output/
+
+# If you download/cache model files locally in the project folder
+.cache/
+huggingface/
+.huggingface/
+models/
+
+# ==============================================================================
+# Input Documents
+# ==============================================================================
+# By default, we keep the documents directory tracked in Git so the folder structure is preserved,
+# but we ignore actual personal/confidential files placed inside it.
+# Uncomment the lines below if you want to prevent committing any ingested documents:
+# documents/*
+# !documents/.gitkeep
+
+# ==============================================================================
+# Environment Variables & Secrets
+# ==============================================================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ==============================================================================
+# Editor and IDE Configurations
+# ==============================================================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# ==============================================================================
+# OS junk files
+# ==============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

@@ -1,0 +1,27 @@
+SunState Gas & Electric
+1000 Energy Blvd, Phoenix, AZ 85004
+
+COMBINED UTILITY BILL
+
+Account Number: SS-88112-C
+Name: Maria Gonzalez
+Address: 78 Desert Rose Lane, Scottsdale, AZ 85251
+Service Period: February 1, 2025 – February 28, 2025
+
+Electricity:
+  Usage: 620 kWh
+  Charge: $74.40
+
+Natural Gas:
+  Usage: 32 therms
+  Charge: $38.40
+
+Fixed Charges:
+  Meter Rental            $3.00
+  Environmental Fee       $2.10
+  State Tax               $5.79
+
+Amount Due: $123.69
+Due Date: March 18, 2025
+
+Paperless billing available at sunstateenergy.com

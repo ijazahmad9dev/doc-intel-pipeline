@@ -1,0 +1,34 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is entered into as of March 1, 2025,
+between Horizon Consulting Group ("Service Provider") and Pinnacle Corp ("Client").
+
+1. SCOPE OF SERVICES
+The Service Provider agrees to deliver strategic business consulting services
+including market analysis, process optimization, and executive advisory.
+
+2. TERM
+This Agreement commences on March 1, 2025 and continues for 12 months unless
+terminated earlier per Section 6.
+
+3. FEES
+The Client agrees to pay a monthly retainer of $5,000, invoiced on the first of each month.
+
+4. CONFIDENTIALITY
+Both parties agree to maintain strict confidentiality regarding all proprietary
+business information disclosed during the term of this Agreement.
+
+5. INTELLECTUAL PROPERTY
+All deliverables produced under this Agreement shall be the sole property of the Client.
+
+6. TERMINATION
+Either party may terminate this Agreement with 30 days written notice.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.
+
+Horizon Consulting Group                Pinnacle Corp
+_____________________                   _____________________
+Signature                               Signature
