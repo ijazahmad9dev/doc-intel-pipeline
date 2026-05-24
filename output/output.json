@@ -1,0 +1,82 @@
+{
+  "invoice_1.txt": {
+    "class": "Invoice",
+    "invoice_number": "INV-2025-001",
+    "date": "January 5, 2025",
+    "company": "ACME Corporation",
+    "total_amount": 1350.0
+  },
+  "invoice_2.txt": {
+    "class": "Invoice",
+    "invoice_number": "INV-8842",
+    "date": "March 12, 2025",
+    "company": "Blue Sky Services Inc.",
+    "total_amount": 3670.5
+  },
+  "invoice_3.txt": {
+    "class": "Invoice",
+    "invoice_number": "ND-20250318",
+    "date": "18 March 2025",
+    "company": "StartUp Ventures LLC",
+    "total_amount": 4500.0
+  },
+  "invoice_4.txt": {
+    "class": "Invoice",
+    "invoice_number": "GS-20250422",
+    "date": "April 22, 2025",
+    "company": "Global Supply Co.",
+    "total_amount": 1390.0
+  },
+  "other_contract.txt": {
+    "class": "Unclassifiable"
+  },
+  "resume_ali_hassan.txt": {
+    "class": "Resume",
+    "name": "Ali Hassan",
+    "email": "ali.hassan@outlook.com",
+    "phone": "300-1234567",
+    "experience_years": 4
+  },
+  "resume_emily_clark.txt": {
+    "class": "Resume",
+    "name": "Emily Clark",
+    "email": "emily.clark@protonmail.com",
+    "phone": "(617) 555-0321",
+    "experience_years": 11
+  },
+  "resume_john_doe.txt": {
+    "class": "Resume",
+    "name": "John Doe",
+    "email": "john.doe@email.com",
+    "phone": "212-555-0198",
+    "experience_years": 12
+  },
+  "resume_sara_khan.txt": {
+    "class": "Resume",
+    "name": "Sara Khan",
+    "email": "sara.khan@gmail.com",
+    "phone": "+1-415-555-0772",
+    "experience_years": 7
+  },
+  "utility_bill_1.txt": {
+    "class": "Utility Bill",
+    "account_number": "PG-447-2210-09",
+    "date": "February 2, 2025",
+    "usage_kwh": 400.0,
+    "amount_due": 60.7
+  },
+  "utility_bill_2.txt": {
+    "class": "Utility Bill",
+    "account_number": "CW-00881-44",
+    "date": "January 3, 2025",
+    "usage_kwh": null,
+    "amount_due": 66.25
+  },
+  "utility_bill_3.txt": {
+    "class": "Utility Bill",
+    "account_number": "SS-88112-C",
+    "date": "March 18, 2025",
+    "usage_kwh": 620.0,
+    "amount_due": 123.69
+  }
+}

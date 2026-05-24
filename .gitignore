@@ -26,7 +26,7 @@ share/
 # Project Specific Outputs and Vector Search Indices
 # ==============================================================================
 # Dynamic classification/extraction outputs and local FAISS/TF-IDF search indices
-output/
+# output/
 
 # If you download/cache model files locally in the project folder
 .cache/
